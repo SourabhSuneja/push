@@ -1,6 +1,6 @@
 // main.ts
 import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
-import webpush from "https://deno.land/x/web_push@0.3.0/mod.ts";
+import webpush from "https://deno.land/x/web_push@v1.1.0/mod.ts";
 
 // --- VAPID Key Configuration ---
 // Deno Deploy reads these from your project's environment variables.
